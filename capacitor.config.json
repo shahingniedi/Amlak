@@ -1,0 +1,8 @@
+{
+  "appId": "com.amlak.app",
+  "appName": "أملاك",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
